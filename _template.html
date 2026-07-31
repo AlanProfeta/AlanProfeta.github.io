@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<!--
+  MODELO DE PÁGINA NOVA
+  =====================
+  Copie este arquivo, renomeie (ex.: `notas.html`) e edite os 5 pontos marcados
+  com "EDITAR". Veja o passo a passo completo no README.md, seção
+  "Como adicionar uma página nova".
+
+  Este arquivo não está linkado na navegação — ele existe só como molde.
+-->
+<html lang="pt-BR" data-lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- EDITAR 1: título da aba do navegador -->
+<title>Título da página — Alan Profeta</title>
+<!-- EDITAR 2: descrição curta em inglês (aparece no Google) -->
+<meta name="description" content="Short description in English.">
+<!-- EDITAR 3: og:title, og:description e og:url — o que aparece quando o link
+     é compartilhado. O og:url tem que apontar para ESTA página. -->
+<meta property="og:title" content="Título da página — Alan Profeta">
+<meta property="og:description" content="Descrição curta em português.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://alanprofeta.github.io/nome-do-arquivo.html">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="stylesheet" href="assets/style.css">
+<script>try{if(localStorage.getItem('lang')==='en'){document.documentElement.dataset.lang='en';document.documentElement.lang='en'}}catch(e){}</script>
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">Alan Profeta</div>
+    <div class="controls">
+      <div class="seg" data-group="lang" role="group" aria-label="Idioma / Language">
+        <button type="button" data-value="pt" class="active">PT</button>
+        <button type="button" data-value="en">EN</button>
+      </div>
+    </div>
+  </div>
+</header>
+  <!-- EDITAR 4: adicione aqui o link da página nova e ponha class="active" nele.
+       O MESMO bloco <nav> precisa ser copiado para as outras 6 páginas,
+       senão a página nova não aparece no menu delas. -->
+  <nav class="container pagenav" aria-label="Navegação">
+      <a href="index.html"><span class="pt">Início</span><span class="en">Home</span></a>
+      <a href="pesquisa.html"><span class="pt">Pesquisa</span><span class="en">Research</span></a>
+      <a href="publicacoes.html"><span class="pt">Publicações</span><span class="en">Publications</span></a>
+      <a href="projetos.html"><span class="pt">Projetos</span><span class="en">Projects</span></a>
+      <a href="escrita.html"><span class="pt">Escrita</span><span class="en">Writing</span></a>
+      <a href="ensino.html"><span class="pt">Ensino</span><span class="en">Teaching</span></a>
+  </nav>
+
+<main class="container">
+<!-- EDITAR 5: o conteúdo da página. Todo texto precisa das DUAS versões,
+     <span class="pt"> e <span class="en"> — o CSS mostra só a do idioma ativo. -->
+<section id="minha-secao">
+    <p class="section-label"><span class="pt">Rótulo da seção</span><span class="en">Section label</span></p>
+
+    <p>
+      <span class="pt">Texto em português.</span>
+      <span class="en">Text in English.</span>
+    </p>
+  </section>
+</main>
+<footer class="container">
+    <p class="section-label"><span class="pt">Contato</span><span class="en">Contact</span></p>
+    <p class="contact">
+      <span class="pt">O melhor canal é e-mail: <a href="mailto:alanprofeta@estudante.ufscar.br">alanprofeta@estudante.ufscar.br</a>. Também estou no <a href="https://github.com/AlanProfeta">GitHub</a> e no <a href="http://lattes.cnpq.br/7022065851389897">Lattes</a>.</span>
+      <span class="en">The best channel is e-mail: <a href="mailto:alanprofeta@estudante.ufscar.br">alanprofeta@estudante.ufscar.br</a>. I'm also on <a href="https://github.com/AlanProfeta">GitHub</a> and <a href="http://lattes.cnpq.br/7022065851389897">Lattes</a>.</span>
+    </p>
+    <p class="meta">
+      <span class="pt">Última atualização: <span id="last-updated" data-last-updated="pt">julho de 2026</span> · HTML puro, sem frameworks.</span>
+      <span class="en">Last updated: <span data-last-updated="en">July 2026</span> · Plain HTML, no frameworks.</span>
+    </p>
+  </footer>
+<script src="assets/main.js"></script>
+</body>
+</html>
